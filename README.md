@@ -32,9 +32,13 @@ Yujie Zhang · arXiv:2512.08942 [cs.HC] · October 2025 · [Hugging Face Papers]
 
 ## Games & prototypes · 游戏与原型
 
+🥉 **[Fish-Dang Bot: Rolling Laud](https://zeenaz.itch.io/fish-dang-rolling-laud)** · [Hugging Face Open Source AI Game Jam 2023](https://huggingface.co/blog/game-jam-first-edition-results)
+
+I produced this game about a mechanical fish that thinks it’s a dung beetle. Our team placed **[3rd overall out of 88 entries](https://itch.io/jam/open-source-ai-game-jam/rate/2162974)**.<br>
+我担任这款游戏的制作人。玩家操控一条认定自己是蜣螂的机械鱼，捡球、扔球，再借球起跳。我们的作品在首届比赛的 88 款参赛游戏中获得 **综合第 3 名**。
+
 - **[The Worm’s Memoirs · 虫君的回忆](https://straychickenproductions.itch.io/the-worms-memoirs)** — Look after a crumbling house and break out of a daily routine. 照料一栋日渐破败的房子，试着打破日常循环。[Gameplay / 实机录像](https://www.youtube.com/watch?v=nxi7KZRwzAk)
 - **[Witch-Pot · 动物魔药店](https://zeenaz.itch.io/witch-pot)** — Your everyday keystrokes and mouse movements grow herbs for a desktop potion shop. 平时打字、移动鼠标就能攒药材，回来时挑个配方，熬一锅药。
-- **[Fish-Dang Bot](https://zeenaz.itch.io/fish-dang-rolling-laud)** — A mechanical fish thinks it’s a dung beetle. Pick up a ball, throw it, then jump off it. 一条认定自己是蜣螂的机械鱼。捡球、扔球，再借球起跳。
 - **[Scrum Meeting Simulation](https://zeenaz.itch.io/scrum-meeting-simulation)** — I turned a team stand-up into a playable prototype. 我把站会做成了游戏。
 
 [More games / 更多游戏](https://zeenaz.itch.io) · [Free pixel cat / 免费像素猫素材](https://zeenaz.itch.io/free-pixel-animation-cat-6-loops)
